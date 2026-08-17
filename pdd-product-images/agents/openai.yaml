@@ -1,0 +1,13 @@
+interface:
+  display_name: 拼多多商品图
+  short_description: 自动生成动态主图、四张固定任务详情图和规格图
+  default_prompt: 使用 $pdd-product-images，根据产品原图自动识别品类、量词和产品信息，生成主体突出的动态主图、四张固定任务详情图和拼多多全套商品图。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
