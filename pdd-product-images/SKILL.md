@@ -1,4 +1,3 @@
-[SKILL.md](https://github.com/user-attachments/files/31168045/SKILL.md)
 ---
 name: pdd-product-images
 description: Generate complete high-impact Pinduoduo product-image sets for changing daily products from real reference photos, with dynamic product-forward main images, four fixed-role rich detail images, one automatically adapted product-information image, cross-platform safe Chinese typesetting, original-package preservation, exact-count multi-pack images, exact source dimensions, packaging/count/size/color/model/structure specifications, and automatically detected units such as 袋、瓶、支、盒、罐、包、套. Use when the user asks for 拼多多商品图、主图、丰富详情图、产品信息图、标签图、规格图、数量规格、尺寸规格、颜色规格、型号规格、结构规格、1/2/3件规格、小中大规格、不同颜色款、保留原图尺寸、自动识别量词、跨平台中文防乱码，或“按老要求做全套商品图”.
@@ -255,3 +254,4 @@ description: Generate complete high-impact Pinduoduo product-image sets for chan
 > 使用拼多多商品图 Skill，按老要求做全套，自动判断数量、尺寸或颜色规格，并生成对应规格图。
 
 若用户只说“按老要求做全套”，默认生成1张主图、4张丰富详情图、1张自动适配版式的产品信息图和规格图。系统先判断规格维度：用户或原图清楚提供颜色款时逐色生成；有可靠尺寸档位时生成小号/中号/大号；否则生成1/2/3数量规格并自动选择正确量词；不生成白底图。
+
